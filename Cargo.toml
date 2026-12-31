@@ -1,0 +1,17 @@
+[package]
+name = "dsarho"
+version = "0.1.0"
+edition = "2024"
+description = "Ultra-optimized parallel Pollard's rho discrete logarithm solver for DSA (up to 1024-bit+)"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = false
+
+[profile.bench]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
